@@ -1,0 +1,10 @@
+.venv/
+.tools/
+/reference/
+__pycache__/
+*.pyc
+outputs/activity.log
+
+.env
+.env.*
+.streamlit/secrets.toml

@@ -1,0 +1,33 @@
+[data-testid="stSidebar"] [data-testid="stRadio"] label:has(input:checked) {
+    background-color: #BFDBFE;
+    border-radius: 0.25rem;
+}
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+}
+
+button[data-testid^="stBaseButton-primary"]:enabled {
+    color: #0F172A;
+}
+
+button[data-testid^="stBaseButton-primary"]:enabled:is(:hover, :active, :focus-visible) {
+    color: #0F172A;
+    background-color: #60A5FA;
+    border-color: #3B82F6;
+}
+
+button[data-testid^="stBaseButton-secondary"]:enabled {
+    color: #1E3A5F;
+    border-color: #3B82F6;
+}
+
+button[data-testid^="stBaseButton-secondary"]:enabled:is(:hover, :active, :focus-visible) {
+    color: #1E3A5F;
+    background-color: #DBEAFE;
+    border-color: #3B82F6;
+}
+
+[data-testid="stTabs"] button[role="tab"]:is([aria-selected="true"], :hover) {
+    color: #1E3A5F;
+}

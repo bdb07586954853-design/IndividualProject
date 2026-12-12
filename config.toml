@@ -1,0 +1,8 @@
+[paths]
+dataset = "data/Supermarket_dataset_PAI.csv"
+database = "data/supermarket.sqlite3"
+output = "outputs"
+
+[defaults]
+top_k = 5
+preview_rows = 50
